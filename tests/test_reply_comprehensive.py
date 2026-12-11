@@ -324,7 +324,7 @@ STATELESS_TESTS: list[TestCase] = [
     TestCase("边界情况", "语音", expect_rule="buyer_acknowledgment"),
     TestCase("边界情况", "。", expect_rule=["buyer_acknowledgment", "any"], allow_ai=True),
     TestCase("边界情况", "？？？", expect_rule=["any"], allow_ai=True),
-    TestCase("边界情况", "寄件人：广西玉林市北流市西埌镇海洋广告，赖东13687858373 收件人:李生 13828026985 广东省江门市鹤山市雅瑶镇穗鹤二手车城信威汽车 3.5kg电线", expect_is_quote=True, allow_ai=True),
+    TestCase("边界情况", "寄件人：广西玉林市北流市西埌镇示例村，张三13800138000 收件人:李四 13800138001 广东省江门市鹤山市雅瑶镇示例路8号 3.5kg电线", expect_is_quote=True, allow_ai=True),
     TestCase("边界情况", "真的能寄这么便宜？", expect_rule="express_trust"),
     TestCase("边界情况", "不接单了？", expect_rule="express_network"),
     TestCase("边界情况", "下单失败怎么办", expect_rule="express_order_failed"),
